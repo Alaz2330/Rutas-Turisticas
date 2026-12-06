@@ -1,0 +1,17 @@
+<div class="card shadow-sm" ng-controller="CityController">
+    <div class="card-header bg-dark text-white">
+        <i class="bi bi-building"></i> 1. Seleccione Ciudad
+    </div>
+    <div class="list-group list-group-flush">
+        <button type="button"
+                class="list-group-item list-group-item-action"
+                ng-repeat="city in cities"
+                ng-click="selectCity(city)"
+                ng-class="{'active': selectedCity && selectedCity.id === city.id}">
+            <div class="fw-bold">{{ city.nombre }}</div>
+            <small ng-class="selectedCity && selectedCity.id === city.id ? 'text-white-50' : 'text-muted'">
+            {{ city.pais.nombre }}
+            </small>
+        </button>
+    </div>
+</div>

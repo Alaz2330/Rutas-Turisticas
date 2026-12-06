@@ -1,0 +1,13 @@
+<div ng-controller="MapController">
+    <div ng-show="rutaSeleccionada" class="card shadow-sm mb-3">
+        <div class="card-header bg-dark text-white">
+            <h6 class="mb-0">
+                <i class="bi bi-map"></i> Mapa de la Ruta: <strong>{{ rutaSeleccionada.nombre }}</strong>
+            </h6>
+        </div>
+        <div class="card-body p-0">
+            <div id="mapa-rutas" style="height: 400px; width: 100%;"></div>
+        </div>
+    </div>
+</div>
+
